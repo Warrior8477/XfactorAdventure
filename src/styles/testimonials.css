@@ -1,0 +1,648 @@
+/* =========================================
+   XFACTOR - TESTIMONIALS
+========================================= */
+
+.testimonials-section {
+    position: relative;
+
+    width: 100%;
+    padding: 140px 0;
+
+    background: #061812;
+
+    overflow: hidden;
+}
+
+/* =========================================
+   BACKGROUND GLOW
+========================================= */
+
+.testimonials-section::before {
+    content: "";
+
+    position: absolute;
+    top: -300px;
+    left: -350px;
+
+    width: 750px;
+    height: 750px;
+
+    border-radius: 50%;
+
+    background: rgba(212, 160, 23, 0.06);
+
+    filter: blur(170px);
+
+    pointer-events: none;
+}
+
+.testimonials-section::after {
+    content: "";
+
+    position: absolute;
+    right: -350px;
+    bottom: -400px;
+
+    width: 800px;
+    height: 800px;
+
+    border-radius: 50%;
+
+    background: rgba(45, 106, 79, 0.17);
+
+    filter: blur(180px);
+
+    pointer-events: none;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.testimonials-container {
+    position: relative;
+    z-index: 1;
+
+    width: min(1400px, 92%);
+
+    margin: auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.testimonials-header {
+    display: grid;
+
+    grid-template-columns: 1.2fr 0.8fr;
+
+    align-items: end;
+
+    gap: 80px;
+
+    margin-bottom: 75px;
+}
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.testimonial-eyebrow {
+    display: inline-block;
+
+    color: #d4a017;
+
+    font-size: 0.82rem;
+    font-weight: 600;
+
+    letter-spacing: 6px;
+
+    text-transform: uppercase;
+
+    opacity: 0;
+
+    transform: translateY(30px);
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.testimonial-title {
+    margin-top: 22px;
+
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: clamp(4.5rem, 7vw, 7rem);
+
+    font-weight: 400;
+
+    line-height: 0.88;
+
+    letter-spacing: 3px;
+
+    color: #ffffff;
+}
+
+.testimonial-title-line {
+    display: block;
+
+    opacity: 0;
+
+    transform: translateY(80px);
+}
+
+.testimonial-title-accent {
+    color: #d4a017;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.testimonial-description {
+    max-width: 520px;
+
+    padding-bottom: 10px;
+
+    color: #9fa9a4;
+
+    font-size: 1rem;
+
+    line-height: 1.9;
+
+    opacity: 0;
+
+    transform: translateY(50px);
+}
+
+/* =========================================
+   TESTIMONIAL GRID
+========================================= */
+
+.testimonials-grid {
+    display: grid;
+
+    grid-template-columns: 1.05fr 0.95fr;
+
+    gap: 25px;
+
+    align-items: stretch;
+}
+
+/* =========================================
+   FEATURED TESTIMONIAL
+========================================= */
+
+.featured-testimonial {
+    position: relative;
+
+    min-height: 650px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    padding: 65px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+
+    border-radius: 28px;
+
+    background:
+        linear-gradient(145deg,
+            rgba(255, 255, 255, 0.055),
+            rgba(255, 255, 255, 0.018));
+
+    opacity: 0;
+
+    transform: translateX(-80px);
+
+    transition:
+        border-color 0.5s ease,
+        box-shadow 0.5s ease,
+        background 0.5s ease;
+}
+
+.featured-testimonial:hover {
+    border-color: rgba(212, 160, 23, 0.35);
+
+    background:
+        linear-gradient(145deg,
+            rgba(212, 160, 23, 0.07),
+            rgba(255, 255, 255, 0.018));
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.25),
+        0 0 50px rgba(212, 160, 23, 0.05);
+}
+
+/* =========================================
+   LARGE QUOTE
+========================================= */
+
+.featured-quote-icon {
+    position: absolute;
+
+    top: 35px;
+    right: 50px;
+
+    color: rgba(212, 160, 23, 0.07);
+
+    font-size: 12rem;
+
+    pointer-events: none;
+
+    transform: rotate(5deg);
+}
+
+/* =========================================
+   STARS
+========================================= */
+
+.testimonial-stars {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #d4a017;
+
+    font-size: 1rem;
+}
+
+/* =========================================
+   FEATURED REVIEW
+========================================= */
+
+.featured-testimonial blockquote {
+    position: relative;
+    z-index: 2;
+
+    max-width: 850px;
+
+    margin: 60px 0;
+
+    color: #ffffff;
+
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: clamp(2.5rem, 3.7vw, 4.5rem);
+
+    font-weight: 400;
+
+    line-height: 1.15;
+
+    letter-spacing: 1.5px;
+}
+
+/* =========================================
+   USER
+========================================= */
+
+.testimonial-user {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+.testimonial-avatar {
+    flex-shrink: 0;
+
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(212, 160, 23, 0.4);
+
+    border-radius: 50%;
+
+    background: rgba(212, 160, 23, 0.08);
+
+    color: #d4a017;
+
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 1.35rem;
+
+    letter-spacing: 1px;
+}
+
+.testimonial-user-info h3 {
+    color: #ffffff;
+
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.testimonial-user-info span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #d4a017;
+
+    font-size: 0.82rem;
+}
+
+.testimonial-user-info small {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #77817c;
+
+    font-size: 0.75rem;
+}
+
+/* =========================================
+   SIDE TESTIMONIALS
+========================================= */
+
+.side-testimonials {
+    display: grid;
+
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+/* =========================================
+   SIDE CARD
+========================================= */
+
+.side-testimonial {
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    padding: 30px 35px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 22px;
+
+    background: rgba(255, 255, 255, 0.025);
+
+    opacity: 0;
+
+    transform: translateX(80px);
+
+    transition:
+        transform 0.45s cubic-bezier(0.19, 1, 0.22, 1),
+        background 0.45s ease,
+        border-color 0.45s ease;
+}
+
+.side-testimonial:hover {
+    transform: translateY(-5px);
+
+    background: rgba(255, 255, 255, 0.045);
+
+    border-color: rgba(212, 160, 23, 0.28);
+}
+
+/* =========================================
+   SIDE TOP
+========================================= */
+
+.side-testimonial-top {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.side-quote-icon {
+    color: rgba(212, 160, 23, 0.12);
+
+    font-size: 2.4rem;
+}
+
+/* =========================================
+   SIDE REVIEW
+========================================= */
+
+.side-testimonial>p {
+    margin: 22px 0;
+
+    color: #c1c7c4;
+
+    font-size: 0.92rem;
+
+    line-height: 1.75;
+}
+
+/* =========================================
+   SIDE USER
+========================================= */
+
+.side-testimonial .testimonial-avatar {
+    width: 48px;
+    height: 48px;
+
+    font-size: 1.1rem;
+}
+
+.side-testimonial .testimonial-user {
+    gap: 14px;
+}
+
+/* =========================================
+   GOLD EDGE
+========================================= */
+
+.featured-testimonial::after,
+.side-testimonial::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: #d4a017;
+
+    transition: width 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.featured-testimonial:hover::after,
+.side-testimonial:hover::after {
+    width: 100%;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .testimonials-section {
+        padding: 110px 0;
+    }
+
+    .testimonials-header {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        margin-bottom: 60px;
+    }
+
+    .testimonial-description {
+        max-width: 650px;
+
+        padding-bottom: 0;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-testimonial {
+        min-height: 550px;
+
+        padding: 55px;
+    }
+
+    .side-testimonials {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .side-testimonial {
+        min-height: 330px;
+
+        padding: 28px;
+    }
+
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .side-testimonials {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+    .side-testimonial {
+        min-height: auto;
+
+        padding: 32px;
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .testimonials-section {
+        padding: 85px 0;
+    }
+
+    .testimonials-container {
+        width: min(92%, 600px);
+    }
+
+    .testimonials-header {
+        gap: 30px;
+
+        margin-bottom: 50px;
+    }
+
+    .testimonial-eyebrow {
+        font-size: 0.74rem;
+
+        letter-spacing: 4px;
+    }
+
+    .testimonial-title {
+        margin-top: 18px;
+
+        font-size: clamp(3.4rem, 16vw, 5rem);
+
+        line-height: 0.9;
+    }
+
+    .testimonial-description {
+        font-size: 0.95rem;
+
+        line-height: 1.8;
+    }
+
+    .featured-testimonial {
+        min-height: 500px;
+
+        padding: 40px 28px;
+
+        border-radius: 22px;
+    }
+
+    .featured-quote-icon {
+        top: 35px;
+        right: 20px;
+
+        font-size: 8rem;
+    }
+
+    .featured-testimonial blockquote {
+        margin: 50px 0;
+
+        font-size: clamp(2.2rem, 10vw, 3.4rem);
+    }
+
+    .side-testimonial {
+        padding: 28px 24px;
+
+        border-radius: 20px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .testimonial-title {
+        font-size: 3.3rem;
+    }
+
+    .featured-testimonial {
+        min-height: 480px;
+
+        padding: 35px 24px;
+    }
+
+    .featured-testimonial blockquote {
+        font-size: 2.2rem;
+
+        line-height: 1.2;
+    }
+
+    .testimonial-avatar {
+        width: 52px;
+        height: 52px;
+    }
+
+    .side-testimonial {
+        padding: 25px 22px;
+    }
+
+}

@@ -1,0 +1,280 @@
+/* =====================================================
+   HERO SECTION - XFACTOR ADVENTURES
+   ===================================================== */
+
+:root {
+  --hero-bg: #081c15;
+  --hero-gold: #D4A017;
+  --hero-text: #fff;
+  --hero-muted: #d7d7d7;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 700px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  background: var(--hero-bg);
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform-origin: center;
+  animation: heroZoom 28s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center,
+      rgba(0, 0, 0, .15),
+      rgba(0, 0, 0, .72));
+}
+
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom,
+      rgba(0, 0, 0, .10) 0%,
+      rgba(0, 0, 0, .22) 35%,
+      rgba(8, 28, 21, .90) 100%);
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 180px;
+  background: linear-gradient(to bottom, transparent, var(--hero-bg));
+}
+
+.hero-content {
+  position: relative;
+  z-index: 5;
+  width: min(1100px, 92%);
+  text-align: center;
+  padding-top: 140px;
+  animation: floatHero 6s ease-in-out infinite;
+  transform: translateY(-40px);
+}
+
+.hero-subtitle {
+  display: inline-block;
+  color: var(--hero-gold);
+  text-transform: uppercase;
+  letter-spacing: 12px;
+  font-size: .9rem;
+  font-weight: 600;
+  opacity: .9;
+}
+
+.hero-title {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin-top: 24px;
+}
+
+.hero-title span {
+  display: block;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(4rem, 10vw, 8rem);
+  line-height: .82;
+  letter-spacing: 4px;
+  color: var(--hero-text);
+}
+
+.hero-description {
+  margin: 30px auto 0;
+  max-width: 650px;
+  color: var(--hero-muted);
+  font-size: 1.15rem;
+  line-height: 1.9;
+}
+
+.hero-tags {
+  margin-top: 22px;
+  color: var(--hero-gold);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-size: .82rem;
+  opacity: .8;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 60px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 18px 34px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all .5s cubic-bezier(.19, 1, .22, 1);
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  background: var(--hero-gold);
+  color: #081c15;
+}
+
+.btn-primary:hover {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 15px 40px rgba(212, 160, 23, .45);
+}
+
+.btn-secondary {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .30);
+  background: rgba(255, 255, 255, .12);
+  backdrop-filter: blur(18px);
+}
+
+.btn-secondary:hover {
+  background: #fff;
+  color: #081c15;
+  transform: translateY(-6px);
+}
+
+.scroll-indicator {
+
+  margin-top: 60px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 18px;
+
+}
+
+.scroll-indicator span {
+  color: #fff;
+  font-size: .72rem;
+  letter-spacing: 6px;
+  opacity: .8;
+}
+
+.scroll-line {
+  width: 2px;
+  height: 70px;
+  background: rgba(255, 255, 255, .18);
+  position: relative;
+  overflow: hidden;
+}
+
+.scroll-dot {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 18px;
+  background: var(--hero-gold);
+  animation: scrollLine 1.8s infinite;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes floatHero {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes scrollLine {
+  from {
+    transform: translateY(-25px);
+  }
+
+  to {
+    transform: translateY(70px);
+  }
+}
+
+@media (max-width:992px) {
+  .hero {
+    min-height: 620px;
+  }
+}
+
+@media (max-width:768px) {
+  .hero {
+    min-height: 100svh;
+  }
+
+  .hero-content {
+    padding-top: 40px;
+  }
+
+  .hero-subtitle {
+    font-size: .75rem;
+    letter-spacing: 6px;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    margin-top: 40px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .scroll-indicator {
+    bottom: 35px;
+  }
+}
+
+@media (max-width:480px) {
+  .hero-content {
+    width: 92%;
+  }
+
+  .hero-description {
+    margin-top: 20px;
+  }
+}

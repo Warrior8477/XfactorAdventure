@@ -1,0 +1,472 @@
+/* =========================================
+   WHY CHOOSE XFACTOR
+========================================= */
+
+.why-choose {
+    position: relative;
+
+    width: 100%;
+    padding: 140px 0;
+
+    background: #061812;
+
+    overflow: hidden;
+}
+
+/* =========================================
+   BACKGROUND DETAILS
+========================================= */
+
+.why-choose::before {
+    content: "";
+
+    position: absolute;
+    top: -350px;
+    left: -300px;
+
+    width: 700px;
+    height: 700px;
+
+    border-radius: 50%;
+
+    background: rgba(212, 160, 23, 0.08);
+
+    filter: blur(150px);
+
+    pointer-events: none;
+}
+
+.why-choose::after {
+    content: "";
+
+    position: absolute;
+    right: -300px;
+    bottom: -400px;
+
+    width: 750px;
+    height: 750px;
+
+    border-radius: 50%;
+
+    background: rgba(45, 106, 79, 0.18);
+
+    filter: blur(170px);
+
+    pointer-events: none;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.why-container {
+    position: relative;
+    z-index: 1;
+
+    width: min(1400px, 92%);
+
+    margin: auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.why-header {
+    display: grid;
+
+    grid-template-columns: 1.2fr 0.8fr;
+
+    align-items: end;
+
+    gap: 80px;
+
+    margin-bottom: 85px;
+}
+
+/* =========================================
+   EYEBROW
+========================================= */
+
+.why-eyebrow {
+    display: inline-block;
+
+    color: #d4a017;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    letter-spacing: 6px;
+
+    text-transform: uppercase;
+
+    opacity: 0;
+
+    transform: translateY(30px);
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.why-title {
+    margin-top: 22px;
+
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: clamp(4.5rem, 7vw, 7.5rem);
+
+    font-weight: 400;
+
+    letter-spacing: 3px;
+
+    line-height: 0.88;
+
+    color: #ffffff;
+}
+
+.why-title-line {
+    display: block;
+
+    opacity: 0;
+
+    transform: translateY(80px);
+}
+
+.why-title-accent {
+    color: #d4a017;
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.why-intro {
+    padding-bottom: 8px;
+
+    opacity: 0;
+
+    transform: translateY(50px);
+}
+
+.why-intro>p {
+    color: #ffffff;
+
+    font-size: clamp(1.5rem, 2vw, 2.2rem);
+
+    font-weight: 600;
+
+    line-height: 1.35;
+}
+
+.why-intro>span {
+    display: block;
+
+    max-width: 500px;
+
+    margin-top: 25px;
+
+    color: #9fa9a4;
+
+    font-size: 1rem;
+
+    line-height: 1.9;
+}
+
+/* =========================================
+   GRID
+========================================= */
+
+.why-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.why-card {
+    position: relative;
+
+    min-height: 440px;
+
+    padding: 45px 35px;
+
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+
+    opacity: 0;
+
+    transform: translateY(80px);
+
+    transition:
+        background 0.45s ease,
+        transform 0.45s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.why-card:first-child {
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.why-card:hover {
+    background: rgba(255, 255, 255, 0.035);
+
+    transform: translateY(-8px);
+}
+
+/* =========================================
+   LARGE NUMBER
+========================================= */
+
+.why-number {
+    position: absolute;
+
+    top: 20px;
+    right: 25px;
+
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 7rem;
+
+    line-height: 1;
+
+    color: rgba(255, 255, 255, 0.035);
+
+    pointer-events: none;
+
+    transition:
+        color 0.4s ease,
+        transform 0.4s ease;
+}
+
+.why-card:hover .why-number {
+    color: rgba(212, 160, 23, 0.1);
+
+    transform: translateY(-5px);
+}
+
+/* =========================================
+   ICON
+========================================= */
+
+.why-icon {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 72px;
+    height: 72px;
+
+    border: 1px solid rgba(212, 160, 23, 0.25);
+
+    border-radius: 50%;
+
+    color: #d4a017;
+
+    font-size: 1.6rem;
+
+    background: rgba(212, 160, 23, 0.05);
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.why-card:hover .why-icon {
+    transform: translateY(-5px) rotate(-5deg);
+
+    background: #d4a017;
+
+    border-color: #d4a017;
+
+    color: #061812;
+}
+
+/* =========================================
+   GOLD LINE
+========================================= */
+
+.why-card-line {
+    width: 45px;
+    height: 2px;
+
+    margin-top: 80px;
+
+    background: #d4a017;
+
+    transform-origin: left;
+
+    transition: width 0.45s ease;
+}
+
+.why-card:hover .why-card-line {
+    width: 90px;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.why-card h3 {
+    margin-top: 28px;
+
+    color: #ffffff;
+
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 2rem;
+
+    font-weight: 400;
+
+    letter-spacing: 1.5px;
+}
+
+.why-card p {
+    margin-top: 18px;
+
+    color: #9fa9a4;
+
+    font-size: 0.95rem;
+
+    line-height: 1.8;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .why-choose {
+        padding: 110px 0;
+    }
+
+    .why-header {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        margin-bottom: 65px;
+    }
+
+    .why-intro>span {
+        max-width: 650px;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-card {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .why-card:nth-child(odd) {
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .why-choose {
+        padding: 85px 0;
+    }
+
+    .why-container {
+        width: min(92%, 600px);
+    }
+
+    .why-header {
+        gap: 35px;
+
+        margin-bottom: 55px;
+    }
+
+    .why-eyebrow {
+        letter-spacing: 4px;
+
+        font-size: 0.75rem;
+    }
+
+    .why-title {
+        margin-top: 18px;
+
+        font-size: clamp(3.5rem, 17vw, 5.5rem);
+
+        line-height: 0.9;
+    }
+
+    .why-intro>p {
+        font-size: 1.5rem;
+    }
+
+    .why-intro>span {
+        margin-top: 18px;
+
+        font-size: 0.95rem;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-card {
+        min-height: auto;
+
+        padding: 40px 28px 50px;
+
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .why-card-line {
+        margin-top: 55px;
+    }
+
+    .why-number {
+        font-size: 5.5rem;
+    }
+
+    .why-card h3 {
+        font-size: 1.8rem;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .why-title {
+        font-size: 3.4rem;
+    }
+
+    .why-card {
+        padding: 35px 24px 45px;
+    }
+
+    .why-icon {
+        width: 64px;
+        height: 64px;
+
+        font-size: 1.4rem;
+    }
+
+}

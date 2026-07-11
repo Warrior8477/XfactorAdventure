@@ -1,0 +1,360 @@
+/* =========================================
+   ADVENTURE CATEGORIES
+========================================= */
+
+.adventure-categories {
+
+    width: 100%;
+    padding: 120px 0;
+    background: #081C15;
+    overflow: hidden;
+
+}
+
+.adventure-container {
+
+    width: min(1400px, 92%);
+    margin: auto;
+
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.category-subtitle {
+
+    display: block;
+
+    text-align: center;
+
+    color: #D4A017;
+
+    letter-spacing: 5px;
+
+    text-transform: uppercase;
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+}
+
+.category-title {
+
+    margin-top: 18px;
+
+    text-align: center;
+
+    font-family: "Bebas Neue", sans-serif;
+
+    font-size: 4.5rem;
+
+    color: white;
+
+    letter-spacing: 2px;
+
+    opacity: 0;
+
+    transform: translateY(40px);
+
+}
+
+.category-description {
+
+    width: min(700px, 90%);
+
+    margin: 20px auto 70px;
+
+    text-align: center;
+
+    color: #bdbdbd;
+
+    line-height: 1.8;
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+}
+
+/* ===========================
+   Masonry Grid
+=========================== */
+
+.category-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    gap: 28px;
+
+    align-items: stretch;
+
+}
+
+.adventure-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 28px;
+
+    cursor: pointer;
+
+    opacity: 0;
+
+    transform: translateY(80px);
+
+}
+
+/* Left & Right Cards */
+
+.adventure-card.small {
+
+    height: 270px;
+
+}
+
+/* Center Card */
+
+.adventure-card.large {
+
+    grid-row: span 2;
+
+    height: 568px;
+
+}
+
+/* ===========================
+   Image
+=========================== */
+
+.adventure-card img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .9s ease;
+
+}
+
+.adventure-card:hover img {
+
+    transform: scale(1.12);
+
+}
+
+/* ===========================
+   Overlay
+=========================== */
+
+.card-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    padding: 28px;
+
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, .88),
+            rgba(0, 0, 0, .25),
+            rgba(0, 0, 0, .05));
+
+}
+
+/* ===========================
+   Bottom
+=========================== */
+
+.card-bottom {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+.card-bottom h3 {
+
+    color: white;
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    max-width: 70%;
+
+    line-height: 1.2;
+
+}
+
+.card-bottom button {
+
+    width: 62px;
+
+    height: 62px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #D4A017;
+
+    color: #081C15;
+
+    cursor: pointer;
+
+    font-size: 1.15rem;
+
+    transition: .35s ease;
+
+}
+
+.card-bottom button:hover {
+
+    transform: scale(1.12);
+
+}
+
+.card-bottom button svg {
+
+    transition: .35s ease;
+
+}
+
+.card-bottom button:hover svg {
+
+    transform: translateX(5px);
+
+}
+
+/* ===========================
+   Premium Hover
+=========================== */
+
+.adventure-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border: 2px solid transparent;
+
+    border-radius: 28px;
+
+    transition: .35s;
+
+}
+
+.adventure-card:hover::after {
+
+    border-color: rgba(212, 160, 23, .6);
+
+}
+
+.adventure-card:hover {
+
+    box-shadow:
+
+        0 25px 60px rgba(0, 0, 0, .35),
+
+        0 0 40px rgba(212, 160, 23, .15);
+
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media(max-width:1100px) {
+
+    .category-grid {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+    .adventure-card.large {
+
+        grid-row: auto;
+
+        height: 420px;
+
+    }
+
+    .adventure-card.small {
+
+        height: 260px;
+
+    }
+
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media(max-width:768px) {
+
+    .adventure-categories {
+
+        padding: 80px 0;
+
+    }
+
+    .category-title {
+
+        font-size: 3rem;
+
+    }
+
+    .category-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .adventure-card.small,
+    .adventure-card.large {
+
+        height: 320px;
+
+    }
+
+    .card-overlay {
+
+        padding: 20px;
+
+    }
+
+    .card-bottom h3 {
+
+        font-size: 1.6rem;
+
+    }
+
+    .card-bottom button {
+
+        width: 55px;
+        height: 55px;
+
+    }
+
+}

@@ -1,0 +1,184 @@
+/* =====================================================
+   NAVBAR - XFACTOR ADVENTURES
+   ===================================================== */
+
+:root {
+    --nav-bg: rgba(255, 255, 255, .08);
+    --nav-border: rgba(255, 255, 255, .15);
+    --gold: #D4A017;
+}
+
+.navbar {
+    position: fixed;
+    top: 32px;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: all .45s cubic-bezier(.19, 1, .22, 1);
+}
+
+.nav-container {
+    width: min(1380px, 92%);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 28px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    transition: all .45s cubic-bezier(.19, 1, .22, 1);
+}
+
+.navbar.scrolled .nav-container {
+    background: var(--nav-bg);
+    backdrop-filter: blur(18px);
+    border-color: var(--nav-border);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, .18);
+    padding: 12px 24px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #fff;
+}
+
+.logo span {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--gold);
+    color: #081c15;
+    font-weight: 800;
+    font-size: 1.1rem;
+}
+
+.logo h3 {
+    margin: 0;
+    font-size: 1rem;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    margin: 2px 0 0;
+    font-size: .72rem;
+    letter-spacing: 3px;
+    opacity: .75;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.nav-menu a {
+    position: relative;
+    color: #fff;
+    text-decoration: none;
+    font-size: .95rem;
+    transition: .35s;
+}
+
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: width .35s;
+}
+
+.nav-menu a:hover {
+    color: var(--gold);
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+.book-btn {
+    border: none;
+    border-radius: 999px;
+    background: var(--gold);
+    color: #081c15;
+    padding: 14px 28px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .35s;
+}
+
+.book-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(212, 160, 23, .35);
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: none;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+    padding: 16px 34px;
+    font-size: 16px;
+}
+
+@media(max-width:992px) {
+
+    .book-btn {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 320px;
+        height: 100vh;
+        background: rgba(8, 28, 21, .95);
+        backdrop-filter: blur(20px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 36px;
+        transition: right .45s ease;
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .nav-menu a {
+        font-size: 1.25rem;
+    }
+
+    .nav-container {
+        padding: 14px 20px;
+    }
+}
+
+@media(max-width:600px) {
+
+    .logo h3 {
+        font-size: .9rem;
+    }
+
+    .logo p {
+        display: none;
+    }
+
+    .nav-container {
+        width: 94%;
+    }
+
+}
