@@ -6,7 +6,7 @@ import FinalCTA from "../components/sections/FinalCTA";
 import Gallery from "../components/sections/Gallery";
 import Hero from "../components/sections/Hero";
 import Stats from "../components/sections/Stats";
-import Testimonials from "../components/sections/testimonials";
+import Testimonials from "../components/sections/Testimonials";
 import WhyChoose from "../components/sections/WhyChoose";
 
 const Home = () => {
